@@ -134,11 +134,11 @@ $$
 
 $$
 \widehat{\delta}_k =
-\frac{1}{2}\max\left\{
+\frac{1}{2}\max(
 0,\,
 -\nabla f(x_k)^\top d_k
 +\frac{1}{2}\|\nabla f(x_k)\|_2\|r_k\|_2
-\right\},
+),
 \qquad
 \frac{\lambda_k^2}{2}\leq\widehat{\delta}_k.
 $$
