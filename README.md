@@ -29,10 +29,10 @@ $$
 
 $$
 \nabla^2 f(x)=
-\operatorname{diag}\!\left(
+\mathrm{diag}\!\left(
   \frac{2(1+x^2)}{(1-x^2)^2}
 \right)
-+A^\top\operatorname{diag}\!\left(
++A^\top\mathrm{diag}\!\left(
   \frac{1}{(b-Ax)^2}
 \right)A.
 $$
@@ -72,7 +72,7 @@ $$
 Гессиан представляется в виде
 
 $$
-H=D+A^\top\operatorname{diag}(w^2)A,
+H=D+A^\top\mathrm{diag}(w^2)A,
 \qquad
 w_i=\frac{1}{b_i-a_i^\top x},
 $$
@@ -80,7 +80,7 @@ $$
 где
 
 $$
-D=\operatorname{diag}\!\left(
+D=\mathrm{diag}\!\left(
 \frac{2(1+x^2)}{(1-x^2)^2}
 \right).
 $$
@@ -133,23 +133,23 @@ $$
 Из структуры гессиана следует $H(x)\succeq2I$, а значит $\|H(x)^{-1}\|_2\leq1/2$. Это позволяет вычислить верхнюю оценку половины квадрата декремента:
 
 $$
-\widehat\delta_k=
-\frac12\max\left\{
-0,
+\widehat{\delta}_k =
+\frac{1}{2}\max\left\{
+0,\,
 -\nabla f(x_k)^\top d_k
-+\frac12\|\nabla f(x_k)\|_2\|r_k\|_2
++\frac{1}{2}\|\nabla f(x_k)\|_2\|r_k\|_2
 \right\},
 \qquad
-\frac{\lambda_k^2}{2}\leq\widehat\delta_k.
+\frac{\lambda_k^2}{2}\leq\widehat{\delta}_k.
 $$
 
 В ноутбуке используется критерий
 
 $$
-\boxed{\widehat\delta_k\leq\texttt{newton\_eps}},
+\boxed{\widehat{\delta}_k\leq\varepsilon_{\mathrm{Newton}}}.
 $$
 
-где `newton_eps = 1e-5`. Таким образом, критерий остановки задан по верхней оценке половины квадрата декремента Ньютона, а не непосредственно по разности значений целевой функции.
+где `newton_eps = 1e-5`. Таким образом, критерий остановки задан по верхней оценке половины квадрата декремента Ньютона.
 
 Дополнительно для самосогласованной функции при $\lambda<1$ справедлива оценка
 
