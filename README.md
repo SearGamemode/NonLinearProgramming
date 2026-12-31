@@ -29,10 +29,10 @@ $$
 
 $$
 \nabla^2 f(x)=
-\mathrm{diag}\!\left(
+\mathrm{diag}\\left(
   \frac{2(1+x^2)}{(1-x^2)^2}
 \right)
-+A^\top\mathrm{diag}\!\left(
++A^\top\mathrm{diag}\\left(
   \frac{1}{(b-Ax)^2}
 \right)A.
 $$
@@ -80,7 +80,7 @@ $$
 где
 
 $$
-D=\mathrm{diag}\!\left(
+D=\mathrm{diag}\\left(
 \frac{2(1+x^2)}{(1-x^2)^2}
 \right).
 $$
